@@ -1,0 +1,146 @@
+:root {
+  --White: hsl(0, 0%, 100%);
+
+  --Stone100: hsl(30, 54%, 90%);
+  --Stone150: hsl(30, 18%, 87%);
+  --Stone600: hsl(30, 10%, 34%);
+  --Stone900: hsl(24, 5%, 18%);
+
+  --Brown800: hsl(14, 45%, 36%);
+
+  --Rose800: hsl(332, 51%, 32%);
+  --Rose50: hsl(330, 100%, 98%);
+}
+
+body {
+  color: var(--Stone600);
+  margin: 0;
+}
+
+* {
+  /* margin: 0;
+  padding: 0; */
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+}
+
+h1,
+h2 {
+  font-family: 'Young Serif', sans-serif;
+  font-weight: 400;
+}
+
+h1 {
+  color: var(--Stone900);
+}
+h2 {
+  color: var(--Brown800);
+}
+h4 {
+  color: var(--Rose800);
+}
+p {
+  color: var(--Stone600);
+  font-size: 16px;
+}
+li {
+  line-height: 1.6;
+}
+
+.container {
+  /* height: 100vh; */
+  width: 100%;
+  background-color: var(--Stone100);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.recipe-pge {
+  width: 750px;
+  padding: 30px;
+  background-color: var(--White);
+  border-radius: 15px;
+  margin: 75px 0;
+}
+
+.recipe-pge img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+header {
+  margin: 5px;
+}
+ul,
+ol {
+  padding-left: 25px;
+}
+li {
+  padding: 5px;
+  padding-left: 10px;
+}
+.des {
+  margin: 5px;
+  background-color: var(--Rose50);
+  padding: 20px;
+  border-radius: 10px;
+}
+.des h4 {
+  margin: 0;
+  padding: 0;
+  font-weight: 600;
+}
+
+.des li::marker {
+  color: var(--Rose800);
+}
+
+section {
+  margin: 5px;
+  border-bottom: 1px solid var(--Stone150);
+}
+section:last-child {
+  border: none;
+}
+
+section li::marker {
+  color: var(--Brown800);
+  font-weight: 800;
+}
+
+table {
+  padding: 100px;
+  width: 100%;
+  border-collapse: collapse;
+}
+table td {
+  border-bottom: 1px solid var(--Stone150);
+  text-align: left;
+  padding: 15px;
+  padding-left: 30px;
+}
+table tr:last-child td {
+  border: none;
+  margin-bottom: 0;
+}
+table .units {
+  color: var(--Brown800);
+  font-weight: 800;
+  text-align: left;
+}
+
+@media (max-width: 800px) {
+  .recipe-pge {
+    width: 100%;
+    padding: 20px;
+    padding-top: 0;
+    margin: 0;
+  }
+  .recipe-pge img {
+    width: calc(100% + 40px);
+    border-radius: 0;
+    margin-left: -20px;
+    text-align: center;
+  }
+}
